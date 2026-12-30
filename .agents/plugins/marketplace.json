@@ -1,10 +1,19 @@
 {
   "name": "hoyla",
+  "interface": {
+    "displayName": "Hoyla"
+  },
   "plugins": [
     {
       "name": "hoyla",
-      "source": { "source": "local", "path": "./hoyla" },
-      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "source": {
+        "source": "local",
+        "path": "./hoyla"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
       "category": "Lifestyle"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "name": "hoyla",
   "displayName": "Hoyla",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Design your own home in 3D. Claude restyles rooms, paints walls, places and builds furniture and sets the lighting in your to-scale Hoyla home, and you watch every change as it happens.",
   "author": {
     "name": "Hoyla",
@@ -10,7 +10,7 @@
   "homepage": "https://hoyla.homes",
   "license": "MIT",
   "keywords": ["interior-design", "home", "floor-plan", "3d", "furniture"],
-  "documentationUrl": "https://hoyla.homes",
+  "documentationUrl": "https://hoyla.homes/help",
   "privacyPolicyUrl": "https://hoyla.homes/privacy",
   "termsOfServiceUrl": "https://hoyla.homes/terms",
   "icon": "./.claude-plugin/icon.png",
