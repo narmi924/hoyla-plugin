@@ -1,0 +1,33 @@
+{
+  "name": "hoyla",
+  "version": "0.1.0",
+  "description": "Design your own home in 3D. Codex restyles rooms, paints walls, places and builds furniture and sets the lighting in your to-scale Hoyla home, and you watch every change as it happens.",
+  "author": {
+    "name": "Hoyla",
+    "url": "https://hoyla.homes"
+  },
+  "homepage": "https://hoyla.homes",
+  "repository": "https://github.com/narmi924/hoyla-plugin",
+  "license": "MIT",
+  "keywords": ["interior-design", "home", "floor-plan", "3d", "furniture"],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Hoyla",
+    "shortDescription": "Design your own home in 3D and watch it change",
+    "longDescription": "Hoyla turns a floor plan into a to-scale 3D home you can walk through. Ask Codex to restyle a room, paint one wall, build a piece of furniture the catalogue does not have, fix the lighting or plan for a new family member. Every change appears on your open Hoyla page within a second, and you can undo it. No home yet? Describe yours and Codex builds one to start from.",
+    "developerName": "Hoyla",
+    "category": "Lifestyle",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://hoyla.homes",
+    "privacyPolicyURL": "https://hoyla.homes/privacy",
+    "termsOfServiceURL": "https://hoyla.homes/terms",
+    "defaultPrompt": [
+      "My flat is about 70 m² with two bedrooms. Set it up in Hoyla and make it calm and warm.",
+      "Show me three really different directions for the living room, side by side."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "brandColor": "#960F24"
+  }
+}

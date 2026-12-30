@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hoyla": {
+      "type": "http",
+      "url": "https://hoyla.homes/mcp"
+    }
+  }
+}

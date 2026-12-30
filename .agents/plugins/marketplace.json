@@ -1,0 +1,11 @@
+{
+  "name": "hoyla",
+  "plugins": [
+    {
+      "name": "hoyla",
+      "source": { "source": "local", "path": "./hoyla" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Lifestyle"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "hoyla",
+  "owner": {
+    "name": "Hoyla"
+  },
+  "plugins": [
+    {
+      "name": "hoyla",
+      "source": "./hoyla",
+      "description": "Design your own home in 3D with Claude and watch every change as it happens."
+    }
+  ],
+  "metadata": {
+    "description": "Hoyla: design your own home in 3D with Claude or Codex and watch every change as it happens."
+  }
+}
