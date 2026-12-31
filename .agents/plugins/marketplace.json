@@ -8,7 +8,7 @@
       "name": "hoyla",
       "source": {
         "source": "local",
-        "path": "./hoyla"
+        "path": "./codex/hoyla"
       },
       "policy": {
         "installation": "AVAILABLE",
