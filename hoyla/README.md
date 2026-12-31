@@ -54,4 +54,6 @@ Several changes land as one step that can be reverted at once.
 
 ## Your data
 
+The plugin runs nothing on your computer. It holds one skill and the address of Hoyla's server, `https://hoyla.homes/mcp`, which the agent reaches after you sign in.
+
 The agent can read and change the homes in your Hoyla account. It cannot see your password or payment details, delete a whole home, or invite people. You can disconnect it at any time in Hoyla. See the [privacy notice](https://hoyla.homes/privacy) and the [help page](https://hoyla.homes/help).
