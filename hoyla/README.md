@@ -25,7 +25,7 @@ codex mcp login hoyla
 
 Hoyla opens in your browser. Sign in or create an account, then choose Allow.
 
-Claude desktop or claude.ai: open [Hoyla in the Claude directory](https://claude.ai/directory/hoyla) and add it.
+Claude desktop or claude.ai: in Settings, open Connectors and add a custom connector with `https://hoyla.homes/mcp`.
 
 ## Examples
 
