@@ -27,7 +27,7 @@ codex mcp login hoyla
 
 浏览器会打开 Hoyla。登录或注册后选择“允许”。
 
-Claude 桌面版或 claude.ai：在“设置”的“连接器”中添加自定义连接器，填入 `https://hoyla.homes/mcp`。
+Claude 桌面版或 claude.ai：打开 [Claude 目录里的 Hoyla](https://claude.ai/directory/hoyla)，添加即可。
 
 ## 示例
 
