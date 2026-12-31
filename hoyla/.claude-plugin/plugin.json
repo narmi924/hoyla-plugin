@@ -11,6 +11,7 @@
   "license": "MIT",
   "keywords": ["interior-design", "home", "floor-plan", "3d", "furniture"],
   "documentationUrl": "https://hoyla.homes/help",
+  "supportUrl": "https://hoyla.homes/support",
   "privacyPolicyUrl": "https://hoyla.homes/privacy",
   "termsOfServiceUrl": "https://hoyla.homes/terms",
   "icon": "./.claude-plugin/icon.png",
